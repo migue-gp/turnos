@@ -1,0 +1,16 @@
+.dashboard-container { width: 100%; margin: 0; min-height: 100vh; background: #0b1220; color: #e5e7eb; }
+.dashboard-nav { display:flex; align-items:center; justify-content:space-between; padding:10px 16px; background:#1f2937; color:white; height:64px; width:100%; box-sizing:border-box; position:fixed; top:0; left:0; right:0; z-index:1000; }
+.brand { font-weight:700; font-size:18px; }
+.dashboard-main { padding:24px; padding-top:88px; color:#e5e7eb; }
+.btn-primary { background:#3b82f6; color:white; border:none; padding:8px 12px; border-radius:6px; cursor:pointer; margin-left:8px; }
+.dashboard-layout { display:grid; grid-template-columns: 1fr 320px; gap:16px; align-items:start; margin-top:12px; }
+.card-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin-top:12px; }
+.card { background:#0f1724; border:1px solid #1f2937; border-radius:8px; padding:12px; box-shadow:0 6px 18px rgba(2,6,23,0.6); }
+.active-card { background: linear-gradient(135deg,#06b6d4,#3b82f6); color:white; border-radius:12px; padding:18px; box-shadow:0 8px 24px rgba(2,6,23,0.2); }
+.numero { font-size:28px; font-weight:800; letter-spacing:1px; margin-bottom:6px; }
+.small-text { opacity:0.9; margin-bottom:8px; }
+.pickup-card { background: linear-gradient(180deg,#0f1724,#0b1220); border:1px solid rgba(99,102,241,0.06); border-radius:10px; padding:14px; box-shadow:0 8px 18px rgba(2,6,23,0.6); display:flex; flex-direction:column; justify-content:space-between; }
+.pickup-num { font-size:20px; font-weight:800; color:#e5e7eb; }
+.pickup-mod { font-size:13px; color:#94a3b8; margin-top:6px; }
+.table { width:100%; border-collapse:collapse; margin-top:12px; }
+.table td, .table th { border:1px solid #1f2937; padding:8px 10px; text-align:left; color:#cbd5e1; }
